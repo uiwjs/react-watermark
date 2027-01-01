@@ -1,4 +1,4 @@
-/*! @uiw/watermark.js v1.0.1 | MIT © 2027 kenny wang <wowohoo@qq.com> https://uiwjs.github.io/react-watermark */
+/*! @uiw/watermark.js v1.0.2 | MIT © 2027 kenny wang <wowohoo@qq.com> https://uiwjs.github.io/react-watermark */
 'use strict';
 
 /**

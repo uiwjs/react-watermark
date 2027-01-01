@@ -1,5 +1,5 @@
 /**! 
- * @uiw/watermark.js v1.0.1 
+ * @uiw/watermark.js v1.0.2 
  * JavaScript library for generating image watermarks using canvas. 
  * 
  * Copyright (c) 2027 kenny wang <wowohoo@qq.com> 
