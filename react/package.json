@@ -1,6 +1,6 @@
 {
   "name": "@uiw/react-watermark",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "React Monorepo Template.",
   "author": "Kenny Wong <wowohoo@qq.com>",
   "homepage": "https://uiwjs.github.io/react-watermark",
@@ -49,7 +49,7 @@
     "react-dom": ">=16.9.0"
   },
   "dependencies": {
-    "@uiw/watermark.js": "1.0.1"
+    "@uiw/watermark.js": "1.0.2"
   },
   "devDependencies": {
     "@babel/runtime": "^7.18.9",
