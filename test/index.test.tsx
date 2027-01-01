@@ -19,4 +19,13 @@ test('renders learn react link', async () => {
   let tree = component.toJSON() as ReactTestRendererJSON;
   const child = tree.children![1] as ReactTestRendererJSON;
   expect(child.props.className).toEqual('w-watermark');
+  expect(child.props.style.printColorAdjust).toBe('exact');
+  expect(child.props.style.WebkitPrintColorAdjust).toBe('exact');
+});
+
+test('allows the caller to override the print style on the watermark layer', () => {
+  const markStyle = { printColorAdjust: 'economy', WebkitPrintColorAdjust: 'economy' } as const;
+  const component = renderer.create(<Watermark content="uiw" markStyle={markStyle} />);
+  const layer = component.root.findByProps({ className: 'w-watermark' });
+  expect(layer.props.style).toMatchObject(markStyle);
 });
