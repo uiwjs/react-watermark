@@ -90,6 +90,8 @@ function FancyWatermark(props: WatermarkProps, ref: ForwardedRef<HTMLDivElement>
     height: '100%',
     backgroundSize: `${gapX + width}px`,
     backgroundRepeat: 'repeat',
+    WebkitPrintColorAdjust: 'exact',
+    printColorAdjust: 'exact',
     ...markStyle,
     pointerEvents: 'none',
   };
