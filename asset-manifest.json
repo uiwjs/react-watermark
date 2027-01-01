@@ -1,19 +1,19 @@
 {
   "files": {
     "main.css": "/static/css/main.7ea575dc.css",
-    "main.js": "/static/js/main.710fd167.js",
-    "refractor-prismjs-vendor.js": "/static/js/refractor-prismjs-vendor.07e548bf.js",
-    "react-vendor.js": "/static/js/react-vendor.82816ae3.js",
+    "main.js": "/static/js/main.dd77689e.js",
+    "refractor-prismjs-vendor.js": "/static/js/refractor-prismjs-vendor.ee6469fd.js",
+    "react-vendor.js": "/static/js/react-vendor.18c13510.js",
     "index.html": "/index.html",
     "main.7ea575dc.css.map": "/static/css/main.7ea575dc.css.map",
-    "main.710fd167.js.map": "/static/js/main.710fd167.js.map",
-    "refractor-prismjs-vendor.07e548bf.js.map": "/static/js/refractor-prismjs-vendor.07e548bf.js.map",
-    "react-vendor.82816ae3.js.map": "/static/js/react-vendor.82816ae3.js.map"
+    "main.dd77689e.js.map": "/static/js/main.dd77689e.js.map",
+    "refractor-prismjs-vendor.ee6469fd.js.map": "/static/js/refractor-prismjs-vendor.ee6469fd.js.map",
+    "react-vendor.18c13510.js.map": "/static/js/react-vendor.18c13510.js.map"
   },
   "entrypoints": [
-    "static/js/refractor-prismjs-vendor.07e548bf.js",
-    "static/js/react-vendor.82816ae3.js",
+    "static/js/refractor-prismjs-vendor.ee6469fd.js",
+    "static/js/react-vendor.18c13510.js",
     "static/css/main.7ea575dc.css",
-    "static/js/main.710fd167.js"
+    "static/js/main.dd77689e.js"
   ]
 }
